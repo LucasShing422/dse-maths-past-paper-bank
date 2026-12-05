@@ -1,1 +1,54 @@
-<!doctype html><title>probe</title>
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DSE Maths Core · Past Paper Bank</title>
+<meta name="description" content="Past paper bank for the compulsory part of DSE Mathematics (Paper 1 & Paper 2), organised by topic, viewable in place — no downloads.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark">∑</span>
+      <span class="brand-text">
+        <strong>DSE Maths Core</strong>
+        <small>Past Paper Bank · Paper 1 &amp; Paper 2</small>
+      </span>
+    </a>
+    <div class="search-wrap">
+      <input id="search" type="search" placeholder="Search questions, years, topics…" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="topbar-actions">
+      <button id="themeBtn" class="icon-btn" title="Toggle dark mode" aria-label="Toggle dark mode">◐</button>
+      <a id="progressBtn" class="pill-btn" href="#/progress">Progress <span id="progressPill" class="pill-num">0</span></a>
+    </div>
+  </div>
+  <nav class="tabs wrap" id="tabs">
+    <a href="#/" data-tab="home">By Topic</a>
+    <a href="#/years" data-tab="years">By Year</a>
+    <a href="#/drill" data-tab="drill">Drill</a>
+    <a href="#/progress" data-tab="progress">Progress</a>
+  </nav>
+</header>
+
+<main id="view" class="wrap"></main>
+
+<footer class="wrap foot">
+  <p>Question scans and papers sourced from <a href="https://dse247.com/subject/maths/" target="_blank" rel="noopener">dse247</a> and <a href="https://passpaper-unstoppable.github.io/dse.life/ppindex/m0/m0.html" target="_blank" rel="noopener">dse.life</a>. Topic names follow the dse.life syllabus index; the year/question labels were extracted from the scans by OCR, so check the original paper if a label looks off. Full papers open inside the page — no downloads.</p>
+  <p style="margin-top:6px;color:var(--ink-3)">Keyboard: ← / → for previous &amp; next question · F toggles question-only / full page · / focuses search.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="data/t0.js"></script>
+<script src="data/t1.js"></script>
+<script src="data/t2.js"></script>
+<script src="data/t3.js"></script>
+<script src="data/years.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
